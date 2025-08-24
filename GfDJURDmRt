@@ -1,0 +1,12 @@
+```python
+import random
+
+def generate_random_sequence(length):
+    sequence = ""
+    for _ in range(length):
+        sequence += random.choice(['A', 'C', 'G', 'T'])
+    return sequence
+
+random_sequence = generate_random_sequence(random.randint(10, 20))
+print(random_sequence)
+```
